@@ -1,0 +1,24 @@
+[
+  {
+    "id": "intro-to-python",
+    "title": "零基础入门 Python",
+    "description": "从零开始，一步步学会用 Python 写程序",
+    "level": "beginner",
+    "chapters": [
+      { "id": "what-is-python", "title": "认识 Python", "order": 1 },
+      { "id": "hello-world", "title": "第一个程序：Hello World", "order": 2 },
+      { "id": "variables", "title": "变量与数据类型", "order": 3 },
+      { "id": "input-output", "title": "输入与输出", "order": 4 },
+      { "id": "operators", "title": "运算符", "order": 5 },
+      { "id": "conditionals", "title": "条件判断", "order": 6 },
+      { "id": "loops", "title": "循环", "order": 7 },
+      { "id": "lists", "title": "列表", "order": 8 },
+      { "id": "functions", "title": "函数", "order": 9 },
+      { "id": "strings", "title": "字符串进阶", "order": 10 },
+      { "id": "dictionaries", "title": "字典", "order": 11 },
+      { "id": "tuple-set", "title": "集合与元组", "order": 12 },
+      { "id": "exceptions", "title": "异常处理", "order": 13 },
+      { "id": "projects", "title": "综合练习", "order": 14 }
+    ]
+  }
+]

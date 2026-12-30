@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ex-exceptions-1",
+    "chapterId": "exceptions",
+    "type": "coding",
+    "difficulty": "easy",
+    "prompt": "用 try/except 处理除以 0 的错误，打印「不能除以 0」。",
+    "starterCode": "try:\n    result = 10 / 0\nexcept ZeroDivisionError:\n    print()",
+    "expectedOutput": "不能除以 0",
+    "explanation": "在 except 分支里 print(\"不能除以 0\")。"
+  },
+  {
+    "id": "ex-exceptions-2",
+    "chapterId": "exceptions",
+    "type": "predict_output",
+    "difficulty": "easy",
+    "prompt": "下面代码会输出什么？",
+    "starterCode": "try:\n    num = int(\"abc\")\nexcept ValueError:\n    print(\"无法转换成数字\")",
+    "expectedOutput": "无法转换成数字",
+    "explanation": "int(\"abc\") 抛 ValueError，被 except 捕获后打印「无法转换成数字」。"
+  }
+]
