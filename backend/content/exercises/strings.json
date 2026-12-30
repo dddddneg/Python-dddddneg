@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ex-strings-1",
+    "chapterId": "strings",
+    "type": "coding",
+    "difficulty": "easy",
+    "prompt": "用 upper() 方法把字符串 \"hello\" 变成全大写并打印。",
+    "starterCode": "print()",
+    "expectedOutput": "HELLO",
+    "explanation": "print(\"hello\".upper()) 输出 HELLO。"
+  },
+  {
+    "id": "ex-strings-2",
+    "chapterId": "strings",
+    "type": "predict_output",
+    "difficulty": "easy",
+    "prompt": "下面代码会输出什么？",
+    "starterCode": "print(len(\"Python\"))",
+    "expectedOutput": "6",
+    "explanation": "\"Python\" 有 6 个字符，len() 返回 6。"
+  },
+  {
+    "id": "ex-strings-3",
+    "chapterId": "strings",
+    "type": "coding",
+    "difficulty": "medium",
+    "prompt": "变量 count = 3，用 f-string 打印「我有3个苹果」。",
+    "starterCode": "count = 3\nprint()",
+    "expectedOutput": "我有3个苹果",
+    "explanation": "print(f\"我有{count}个苹果\") 输出「我有3个苹果」。"
+  }
+]

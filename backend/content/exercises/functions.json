@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ex-functions-1",
+    "chapterId": "functions",
+    "type": "coding",
+    "difficulty": "easy",
+    "prompt": "定义一个函数 add(a, b)，返回 a + b，然后打印 add(3, 5) 的结果。",
+    "starterCode": "def add(a, b):\n    return a + b\n\nprint()",
+    "expectedOutput": "8",
+    "explanation": "print(add(3, 5)) 输出 8。"
+  },
+  {
+    "id": "ex-functions-2",
+    "chapterId": "functions",
+    "type": "predict_output",
+    "difficulty": "easy",
+    "prompt": "下面代码会输出什么？",
+    "starterCode": "def double(x):\n    return x * 2\n\nprint(double(6))",
+    "expectedOutput": "12",
+    "explanation": "double(6) 返回 12。"
+  },
+  {
+    "id": "ex-functions-3",
+    "chapterId": "functions",
+    "type": "coding",
+    "difficulty": "medium",
+    "prompt": "定义一个函数 max2(a, b)，返回较大的数，然后打印 max2(10, 20) 的结果。",
+    "starterCode": "def max2(a, b):\n    return a if a > b else b\n\nprint()",
+    "expectedOutput": "20",
+    "explanation": "max2(10, 20) 返回 20。"
+  }
+]

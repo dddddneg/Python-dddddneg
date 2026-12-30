@@ -1,0 +1,12 @@
+[
+  {
+    "id": "ex-what-is-python-1",
+    "chapterId": "what-is-python",
+    "type": "coding",
+    "difficulty": "easy",
+    "prompt": "使用 print() 打印出「你好，Python」。",
+    "starterCode": "print()",
+    "expectedOutput": "你好，Python",
+    "explanation": "把要输出的文字放进 print 的括号里，并用引号包起来：print(\"你好，Python\")。"
+  }
+]

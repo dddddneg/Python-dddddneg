@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ex-loops-1",
+    "chapterId": "loops",
+    "type": "coding",
+    "difficulty": "easy",
+    "prompt": "用 for 循环打印 1 到 5（每行一个数字）。",
+    "starterCode": "for i in range(1, 6):\n    print(i)",
+    "expectedOutput": "1\n2\n3\n4\n5",
+    "explanation": "range(1, 6) 生成 1~5。"
+  },
+  {
+    "id": "ex-loops-2",
+    "chapterId": "loops",
+    "type": "predict_output",
+    "difficulty": "easy",
+    "prompt": "下面代码会输出什么？（每行一个数字）",
+    "starterCode": "for i in range(3):\n    print(i)",
+    "expectedOutput": "0\n1\n2",
+    "explanation": "range(3) 生成 0, 1, 2。"
+  },
+  {
+    "id": "ex-loops-3",
+    "chapterId": "loops",
+    "type": "coding",
+    "difficulty": "medium",
+    "prompt": "用 while 循环打印 5、4、3、2、1（每行一个数字）。",
+    "starterCode": "i = 5\nwhile i > 0:\n    print(i)\n    i -= 1",
+    "expectedOutput": "5\n4\n3\n2\n1",
+    "explanation": "从 5 开始，每次减 1，直到 0 停止。"
+  }
+]

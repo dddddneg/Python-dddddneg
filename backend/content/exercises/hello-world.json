@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ex-hello-world-1",
+    "chapterId": "hello-world",
+    "type": "coding",
+    "difficulty": "easy",
+    "prompt": "写一个程序，输出 Hello, World!",
+    "starterCode": "print()",
+    "expectedOutput": "Hello, World!",
+    "explanation": "print(\"Hello, World!\")"
+  },
+  {
+    "id": "ex-hello-world-2",
+    "chapterId": "hello-world",
+    "type": "predict_output",
+    "difficulty": "easy",
+    "prompt": "下面这段代码会输出什么？（提示：会输出两行）",
+    "starterCode": "print(\"学习\")\nprint(\"Python\")",
+    "expectedOutput": "学习\nPython",
+    "explanation": "两次 print 会分别输出一行，所以结果是两行：先是「学习」，再是「Python」。"
+  }
+]

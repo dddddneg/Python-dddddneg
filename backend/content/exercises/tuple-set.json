@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ex-tuple-set-1",
+    "chapterId": "tuple-set",
+    "type": "predict_output",
+    "difficulty": "easy",
+    "prompt": "下面代码会输出什么？",
+    "starterCode": "t = (10, 20, 30)\nprint(t[1])",
+    "expectedOutput": "20",
+    "explanation": "元组索引从 0 开始，t[1] 是第二个元素 20。"
+  },
+  {
+    "id": "ex-tuple-set-2",
+    "chapterId": "tuple-set",
+    "type": "coding",
+    "difficulty": "easy",
+    "prompt": "用 set 对列表 [1, 2, 2, 3, 3, 3] 去重，并用 len() 打印去重后的元素个数。",
+    "starterCode": "nums = [1, 2, 2, 3, 3, 3]\nprint()",
+    "expectedOutput": "3",
+    "explanation": "set(nums) 去重后是 {1, 2, 3}，len() 返回 3。"
+  },
+  {
+    "id": "ex-tuple-set-3",
+    "chapterId": "tuple-set",
+    "type": "predict_output",
+    "difficulty": "easy",
+    "prompt": "下面代码会输出什么？",
+    "starterCode": "print(len({1, 2, 2, 3}))",
+    "expectedOutput": "3",
+    "explanation": "集合自动去重，{1, 2, 2, 3} 实际是 {1, 2, 3}，长度为 3。"
+  }
+]
