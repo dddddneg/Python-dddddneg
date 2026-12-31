@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ex-conditionals-1",
+    "chapterId": "conditionals",
+    "type": "coding",
+    "difficulty": "easy",
+    "prompt": "写一个程序：如果 score = 70，判断是否及格（>=60 打印「及格」，否则打印「不及格」）。",
+    "starterCode": "score = 70\n",
+    "expectedOutput": "及格",
+    "explanation": "if score >= 60: print('及格') else: print('不及格')。70 >= 60 为真，输出「及格」。"
+  },
+  {
+    "id": "ex-conditionals-2",
+    "chapterId": "conditionals",
+    "type": "predict_output",
+    "difficulty": "easy",
+    "prompt": "下面代码会输出什么？",
+    "starterCode": "x = 5\nif x > 3:\n    print(\"大\")\nelse:\n    print(\"小\")",
+    "expectedOutput": "大",
+    "explanation": "5 > 3 为真，执行 if 分支，输出「大」。"
+  },
+  {
+    "id": "ex-conditionals-3",
+    "chapterId": "conditionals",
+    "type": "coding",
+    "difficulty": "medium",
+    "prompt": "写程序判断 number = 8 是奇数还是偶数（偶数打印「偶数」，奇数打印「奇数」）。",
+    "starterCode": "number = 8\n",
+    "expectedOutput": "偶数",
+    "explanation": "用 number % 2 == 0 判断：8 是偶数。"
+  }
+]

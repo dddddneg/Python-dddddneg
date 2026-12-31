@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ex-dictionaries-1",
+    "chapterId": "dictionaries",
+    "type": "coding",
+    "difficulty": "easy",
+    "prompt": "创建字典 person = {\"name\": \"小明\", \"age\": 12}，打印 name 的值。",
+    "starterCode": "person = {\"name\": \"小明\", \"age\": 12}\nprint()",
+    "expectedOutput": "小明",
+    "explanation": "print(person[\"name\"]) 输出「小明」。"
+  },
+  {
+    "id": "ex-dictionaries-2",
+    "chapterId": "dictionaries",
+    "type": "predict_output",
+    "difficulty": "easy",
+    "prompt": "下面代码会输出什么？",
+    "starterCode": "d = {\"a\": 1, \"b\": 2}\nprint(d[\"b\"])",
+    "expectedOutput": "2",
+    "explanation": "键 \"b\" 对应的值是 2。"
+  },
+  {
+    "id": "ex-dictionaries-3",
+    "chapterId": "dictionaries",
+    "type": "coding",
+    "difficulty": "medium",
+    "prompt": "创建空字典 person = {}，添加键 \"age\" 值为 12，然后打印 person[\"age\"]。",
+    "starterCode": "person = {}\nperson[\"age\"] = 12\nprint()",
+    "expectedOutput": "12",
+    "explanation": "person[\"age\"] = 12 添加键值对，print(person[\"age\"]) 输出 12。"
+  }
+]

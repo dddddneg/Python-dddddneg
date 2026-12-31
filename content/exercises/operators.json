@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ex-operators-1",
+    "chapterId": "operators",
+    "type": "coding",
+    "difficulty": "easy",
+    "prompt": "用 print 输出 7 * 8 的结果（应为 56）。",
+    "starterCode": "print()",
+    "expectedOutput": "56",
+    "explanation": "print(7 * 8) 输出 56。"
+  },
+  {
+    "id": "ex-operators-2",
+    "chapterId": "operators",
+    "type": "predict_output",
+    "difficulty": "easy",
+    "prompt": "下面代码会输出什么？",
+    "starterCode": "print(17 % 5)",
+    "expectedOutput": "2",
+    "explanation": "17 除以 5 余 2，所以 17 % 5 等于 2。"
+  },
+  {
+    "id": "ex-operators-3",
+    "chapterId": "operators",
+    "type": "coding",
+    "difficulty": "medium",
+    "prompt": "用整除运算符 // 计算 100 除以 3 的整数部分，并打印。",
+    "starterCode": "print()",
+    "expectedOutput": "33",
+    "explanation": "100 // 3 等于 33（整数部分）。"
+  }
+]

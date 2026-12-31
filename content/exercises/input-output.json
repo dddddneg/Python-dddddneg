@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ex-input-output-1",
+    "chapterId": "input-output",
+    "type": "coding",
+    "difficulty": "easy",
+    "prompt": "创建两个字符串变量 a = 'Hello'、b = 'Python'，用 + 把它们拼接并打印，输出应为 HelloPython。",
+    "starterCode": "a = \"Hello\"\nb = \"Python\"\n",
+    "expectedOutput": "HelloPython",
+    "explanation": "用 print(a + b) 即可拼接并输出。"
+  },
+  {
+    "id": "ex-input-output-2",
+    "chapterId": "input-output",
+    "type": "predict_output",
+    "difficulty": "medium",
+    "prompt": "下面代码会输出什么？",
+    "starterCode": "print(\"3\" + \"5\")",
+    "expectedOutput": "35",
+    "explanation": "\"3\" 和 \"5\" 是字符串，+ 对字符串做拼接而不是加法，所以结果是 \"35\"。"
+  }
+]

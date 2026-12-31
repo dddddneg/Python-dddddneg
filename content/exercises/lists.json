@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ex-lists-1",
+    "chapterId": "lists",
+    "type": "coding",
+    "difficulty": "easy",
+    "prompt": "创建一个列表 colors = ['红', '绿', '蓝']，打印它的第一个元素。",
+    "starterCode": "colors = ['红', '绿', '蓝']\nprint()",
+    "expectedOutput": "红",
+    "explanation": "列表索引从 0 开始，第一个元素是 colors[0]。"
+  },
+  {
+    "id": "ex-lists-2",
+    "chapterId": "lists",
+    "type": "predict_output",
+    "difficulty": "easy",
+    "prompt": "下面代码会输出什么？",
+    "starterCode": "nums = [10, 20, 30]\nprint(nums[1])",
+    "expectedOutput": "20",
+    "explanation": "索引 1 是第二个元素，即 20。"
+  },
+  {
+    "id": "ex-lists-3",
+    "chapterId": "lists",
+    "type": "coding",
+    "difficulty": "medium",
+    "prompt": "用 len() 打印列表 [1, 2, 3, 4, 5] 的元素个数。",
+    "starterCode": "nums = [1, 2, 3, 4, 5]\nprint()",
+    "expectedOutput": "5",
+    "explanation": "len(nums) 返回 5。"
+  }
+]
